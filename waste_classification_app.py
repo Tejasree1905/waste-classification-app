@@ -185,6 +185,33 @@ st.markdown(
         padding: 1rem;
         border-radius: 16px;
     }
+    
+/* FIX TEXT VISIBILITY */
+[data-testid="stMetricLabel"] {
+    color: #365c48 !important;
+}
+
+[data-testid="stMetricValue"] {
+    color: #16452f !important;
+}
+
+[data-testid="stMetricDelta"] {
+    color: #365c48 !important;
+}
+
+[data-testid="stCaptionContainer"],
+[data-testid="stCaptionContainer"] p {
+    color: #526f5e !important;
+}
+
+[data-testid="stDataFrame"] {
+    color: #173b2b !important;
+}
+
+.stMarkdown p {
+    color: #365c48;
+}
+
 
     hr {
         border-color: #dcebe0;
